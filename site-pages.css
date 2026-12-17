@@ -41,7 +41,7 @@ footer .footer-credit{display:flex;justify-content:space-between;align-items:cen
 .insurer-hero>h1 span{display:block;color:#92bcff;margin-top:8px}
 .insurer-hero>.page-lead{max-width:47%;font-size:16px;line-height:1.8}
 .insurer-hero-photo{position:absolute;inset:0 0 0 46%;z-index:0;pointer-events:none}
-.insurer-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:right center}
+.insurer-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:var(--insurer-photo-position,right center)}
 .insurer-hero-photo:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#03154e 0%,#03154ee8 12%,#03154e55 48%,#03154e12 100%),linear-gradient(0deg,#03154eaa,transparent 38%,#03154e44)}
 .insurer-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding:30px 6%;background:#0a2058;color:white;border-top:1px solid #ffffff18}
 .insurer-benefits>div{display:flex;align-items:flex-start;gap:16px;padding-right:24px;border-right:1px solid #ffffff24}
@@ -54,21 +54,8 @@ footer .footer-credit{display:flex;justify-content:space-between;align-items:cen
 .insurer-hero .breadcrumbs{margin-bottom:26px}.insurer-brand-row{margin-bottom:24px;gap:16px}.insurer-brand-row .page-kicker{max-width:100%;font-size:9px}
 .insurer-hero-logo{flex-basis:172px;width:172px;height:60px;padding:10px 14px}.insurer-hero-logo img{width:144px;height:40px}
 .insurer-hero>h1{font-size:clamp(30px,7.8vw,48px)}.insurer-hero>.page-lead{font-size:14px}
-.insurer-hero-photo{inset:auto 0 0;height:255px}.insurer-hero-photo img{object-position:center 45%}.insurer-hero-photo:after{background:linear-gradient(180deg,#03154e 0%,#03154e66 32%,#03154e22 70%,#03154e99)}
+.insurer-hero-photo{inset:auto 0 0;height:255px}.insurer-hero-photo img{object-position:var(--insurer-photo-mobile-position,center 45%)}.insurer-hero-photo:after{background:linear-gradient(180deg,#03154e 0%,#03154e66 32%,#03154e22 70%,#03154e99)}
 .insurer-benefits{grid-template-columns:1fr;gap:0;padding:12px 6%}.insurer-benefits>div{border-right:0;border-bottom:1px solid #ffffff20;padding:18px 0;gap:16px}.insurer-benefits>div:last-child{padding:18px 0}.insurer-benefits strong{font-size:15px}
-}
-
-/* Show the complete assessment scene without cropping vehicles or people. */
-.insurer-hero--photo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);column-gap:36px;align-content:start;padding-bottom:48px}
-.insurer-hero--photo>.breadcrumbs{grid-column:1/-1;max-width:100%}
-.insurer-hero--photo>.insurer-brand-row,.insurer-hero--photo>h1,.insurer-hero--photo>.page-lead,.insurer-hero--photo>.page-actions{grid-column:1;max-width:100%;min-width:0}
-.insurer-hero--photo>.insurer-brand-row{margin-bottom:24px}
-.insurer-hero--photo>.insurer-hero-photo{position:relative;inset:auto;grid-column:2;grid-row:2/span 4;align-self:center;width:100%;height:auto;aspect-ratio:16/9;border:1px solid #ffffff20;background:#03154e}
-.insurer-hero--photo>.insurer-hero-photo img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
-.insurer-hero--photo>.insurer-hero-photo:after{display:none}
-@media(max-width:999px){
-.insurer-hero--photo{grid-template-columns:minmax(0,1fr);gap:0;min-height:0;padding-bottom:32px}
-.insurer-hero--photo>.insurer-hero-photo{grid-column:1;grid-row:auto;margin-top:32px;aspect-ratio:16/9}
 }
 
 /* Insurer identity belongs with the detailed content and directory cards. */
