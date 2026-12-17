@@ -58,6 +58,19 @@ footer .footer-credit{display:flex;justify-content:space-between;align-items:cen
 .insurer-benefits{grid-template-columns:1fr;gap:0;padding:12px 6%}.insurer-benefits>div{border-right:0;border-bottom:1px solid #ffffff20;padding:18px 0;gap:16px}.insurer-benefits>div:last-child{padding:18px 0}.insurer-benefits strong{font-size:15px}
 }
 
+/* Show the complete assessment scene without cropping vehicles or people. */
+.insurer-hero--photo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);column-gap:36px;align-content:start;padding-bottom:48px}
+.insurer-hero--photo>.breadcrumbs{grid-column:1/-1;max-width:100%}
+.insurer-hero--photo>.insurer-brand-row,.insurer-hero--photo>h1,.insurer-hero--photo>.page-lead,.insurer-hero--photo>.page-actions{grid-column:1;max-width:100%;min-width:0}
+.insurer-hero--photo>.insurer-brand-row{margin-bottom:24px}
+.insurer-hero--photo>.insurer-hero-photo{position:relative;inset:auto;grid-column:2;grid-row:2/span 4;align-self:center;width:100%;height:auto;aspect-ratio:16/9;border:1px solid #ffffff20;background:#03154e}
+.insurer-hero--photo>.insurer-hero-photo img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.insurer-hero--photo>.insurer-hero-photo:after{display:none}
+@media(max-width:999px){
+.insurer-hero--photo{grid-template-columns:minmax(0,1fr);gap:0;min-height:0;padding-bottom:32px}
+.insurer-hero--photo>.insurer-hero-photo{grid-column:1;grid-row:auto;margin-top:32px;aspect-ratio:16/9}
+}
+
 /* Insurer identity belongs with the detailed content and directory cards. */
 .insurer-brand-row .page-kicker{max-width:none}
 .insurer-section-heading{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-bottom:22px}
