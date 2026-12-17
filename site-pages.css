@@ -41,7 +41,7 @@ footer .footer-credit{display:flex;justify-content:space-between;align-items:cen
 .insurer-hero>h1 span{display:block;color:#92bcff;margin-top:8px}
 .insurer-hero>.page-lead{max-width:47%;font-size:16px;line-height:1.8}
 .insurer-hero-photo{position:absolute;inset:0 0 0 46%;z-index:0;pointer-events:none}
-.insurer-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:48% center}
+.insurer-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:right center}
 .insurer-hero-photo:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#03154e 0%,#03154ee8 12%,#03154e55 48%,#03154e12 100%),linear-gradient(0deg,#03154eaa,transparent 38%,#03154e44)}
 .insurer-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding:30px 6%;background:#0a2058;color:white;border-top:1px solid #ffffff18}
 .insurer-benefits>div{display:flex;align-items:flex-start;gap:16px;padding-right:24px;border-right:1px solid #ffffff24}
